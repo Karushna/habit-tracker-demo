@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(run)",
+      "PowerShell(cd \"C:\\\\Users\\\\karus\\\\habit-tracker\"; $proc = Start-Process -FilePath \"npm\" -ArgumentList \"run\",\"dev\" -PassThru -WindowStyle Hidden; Start-Sleep -Seconds 3; $proc.Id)"
+    ]
+  }
+}
